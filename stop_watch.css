@@ -1,0 +1,59 @@
+body{
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	background-color: hsl(0, 0%, 90%);
+}
+
+#myH1{
+	font-size: 4rem;
+	font-family: arial, sans-serif;
+	color: hsl(0, 0%, 25%)
+}
+#container{
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	padding: 30px;
+    border: 5px, solid;
+	border-radius: 50px;
+	background-color: hsl(0, 0%, 100%);
+}
+#display{
+	font-size: 5rem;
+	font-family: monospace;
+	font-weight: bold;
+	color: hsl(0, 0, 30%);
+	text-shadow: 2px, 2px, 2px hsla(0, 0%, 0%, 0.75);
+	margin-bottom: 25px;
+}
+#controls button{
+    font-size: 1.5rem;
+	font-weight: bold;
+	padding: 10px 20px;
+	margin: 5px;
+	min-width: 125px;
+    border: none;
+	border-radius: 10px;
+	cursor: pointer;
+	color: hsl(0, 0%, 100%);
+	transition: backround-color 0.5s ease;
+}
+#strtBttn{
+	background-color: hsl(120, 90%, 35%);
+}
+#strtBttn:hover{
+	background-color: hsl(120, 90%, 25%);
+}
+#stpBttn{
+	background-color: hsl(0, 100%, 50%);
+}
+#stpBttn:hover{
+	background-color: hsl(0, 100%, 40%);
+}
+#rstBttn{
+	background-color: hsl(240, 100%, 50%);
+}
+#rstBttn:hover{
+	background-color: hsl(240, 100%, 40%);
+}
